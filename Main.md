@@ -14,3 +14,7 @@ Introduction to SDR's.
 [ImageNet Classification with Deep Convolutional Neural Networks](http://www.cs.toronto.edu/~fritz/absps/imagenet.pdf)
 2012, Alex Krizhevsky Ilya Sutskever Geoffrey E. Hinton
 The paper that really kicked off the deep learning revolution
+
+[On the importance of initialization and momentum in deep learning](http://jmlr.org/proceedings/papers/v28/sutskever13.pdf)
+Ilya Sutskever James Martens George Dahl Geo↵rey Hinton
+As per title really. Useful.
