@@ -5,7 +5,7 @@ Compressive Sensing
 Not strictly SDR's, but exceptionally well explained and interesting.
 
 [Properties of Sparse Distributed Representations and their Application to Hierarchical Temporal Memory](https://arxiv.org/pdf/1503.07469v1.pdf)
-Subutai Ahmad, Jeff Hawkins
+2015, Subutai Ahmad, Jeff Hawkins
 Introduction to SDR's.
 
 [Binding and Normalization of Binary Sparse Distributed Representations by Context-Dependent Thinning](https://pdfs.semanticscholar.org/026a/1ec02e15aacd176148eedb487bbc08edf905.pdf)
@@ -16,5 +16,5 @@ Introduction to SDR's.
 The paper that really kicked off the deep learning revolution
 
 [On the importance of initialization and momentum in deep learning](http://jmlr.org/proceedings/papers/v28/sutskever13.pdf)
-Ilya Sutskever James Martens George Dahl Geo↵rey Hinton
+2013, Ilya Sutskever James Martens George Dahl Geo↵rey Hinton
 As per title really. Useful.
