@@ -18,3 +18,7 @@ The paper that really kicked off the deep learning revolution
 [On the importance of initialization and momentum in deep learning](http://jmlr.org/proceedings/papers/v28/sutskever13.pdf)
 2013, Ilya Sutskever James Martens George Dahl Geo↵rey Hinton
 As per title really. Useful.
+
+Lazar, Ukani Zhou 2014
+https://neurokernel.github.io/rfc/nk-rfc2.pdf
+Model of drosophila lamina (first stage of visual system)
