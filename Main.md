@@ -22,3 +22,7 @@ As per title really. Useful.
 Lazar, Ukani Zhou 2014
 https://neurokernel.github.io/rfc/nk-rfc2.pdf
 Model of drosophila lamina (first stage of visual system)
+
+Tuthill, mere, reiser
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806040/#!po=8.13953
+2013 drosophil
