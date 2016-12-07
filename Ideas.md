@@ -10,3 +10,5 @@ Maximum kurtosis detector. Try multiple layers with max pooling. What does it le
 May need to decorrelate if multiple kernels learnt.
 
 Research convolutional dbn
+
+Siamese network or pairs of frames where one pair is from neighbouring sequence in movie and other pair are from completely different movies.
