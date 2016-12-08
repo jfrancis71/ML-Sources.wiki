@@ -19,6 +19,10 @@ The paper that really kicked off the deep learning revolution
 2013, Ilya Sutskever James Martens George Dahl Geo↵rey Hinton
 As per title really. Useful.
 
+[Efficient Backprop](http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf)
+1998, Yann Le Cun, Bottou, Orr, Muller
+See section 4.3 & 4.4, good overview. Specifically explanation of Tanh vs Logistic.
+
 Lazar, Ukani Zhou 2014
 https://neurokernel.github.io/rfc/nk-rfc2.pdf
 Model of drosophila lamina (first stage of visual system)
