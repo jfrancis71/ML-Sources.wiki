@@ -7,6 +7,10 @@ Study drosophila lamina
 Maximum kurtosis detector. Try multiple layers with max pooling. What does it learn on images of textbook?
 May need to decorrelate if multiple kernels learnt.
 
+Factor layers, build mapping functions for general 1d functions. Do we need regularised part of cngrad. Why not just another layer? Current approach allows all layers, but maybe layer specific is better approach.
+
+Layer where filter banks are not fully connected. This could modularise the net, and fewer parameters needed. Better learning as a result?
+
 Research convolutional dbn
 
 Siamese network or pairs of frames where one pair is from neighbouring sequence in movie and other pair are from completely different movies.
