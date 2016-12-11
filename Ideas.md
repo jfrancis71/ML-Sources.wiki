@@ -1,5 +1,8 @@
 Complete training of my scene detector. How well does it work? What is it looking for?
 
+Automatic movie scene aggregator. 4 movies two validation two training. Validation randomly selects one movie, then decide either a random frame from other movie or select one 100 frames further on.
+Note for strongly trmporal data, eg following car around track it can learn temporal information ie what happens next. Ie car is in particular position then it is likely to be in another particular position later. Maybe restrict information to a place code bottleneck to emphasise this.
+
 Debug motion detector
 
 Study drosophila lamina
