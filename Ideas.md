@@ -14,3 +14,5 @@ Layer where filter banks are not fully connected. This could modularise the net,
 Research convolutional dbn
 
 Siamese network or pairs of frames where one pair is from neighbouring sequence in movie and other pair are from completely different movies.
+
+CIFAR-10. Try a more powerful model (no dropout). Then try same model but different initialisation (model 2). Does it make the same mistakes or different mistakes? Try another even more powerful model (model 3). Does model 1 make same mistakes as model 3?
