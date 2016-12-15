@@ -23,6 +23,10 @@ As per title really. Useful.
 1998, Yann Le Cun, Bottou, Orr, Muller
 See section 4.3 & 4.4, good overview. Specifically explanation of Tanh vs Logistic.
 
+[cs231n lecture 5 nn part 2](https://www.youtube.com/watch?v=mzkOF4tULj8&t=2284s)
+Great overview and comparison of activation functions
+
+
 Lazar, Ukani Zhou 2014
 https://neurokernel.github.io/rfc/nk-rfc2.pdf
 Model of drosophila lamina (first stage of visual system)
