@@ -18,4 +18,5 @@ Siamese network or pairs of frames where one pair is from neighbouring sequence 
 CIFAR-10. Try a more powerful model (no dropout). Then try same model but different initialisation (model 2). Does it make the same mistakes or different mistakes? Try another even more powerful model (model 3). Does model 1 make same mistakes as model 3?
 
 http://cnnlocalization.csail.mit.edu/Zhou_Learning_Deep_Features_CVPR_2016_paper.pdf
-worth a read?
+worth a read? Is my salience map at pixel level just too low down. How does this paper
+Relate to my salience map?
