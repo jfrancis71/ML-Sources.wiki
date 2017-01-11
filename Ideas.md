@@ -22,3 +22,5 @@ CIFAR-10. Try a more powerful model (no dropout). Then try same model but differ
 http://cnnlocalization.csail.mit.edu/Zhou_Learning_Deep_Features_CVPR_2016_paper.pdf
 worth a read? Is my salience map at pixel level just too low down. How does this paper
 Relate to my salience map?
+
+Hinton paper on sparse distributed codes and geographical coding. Try out the 2D version, maybe can encode geometrical transformations? Has a 1/3 reduction code (if I remember correctly).
