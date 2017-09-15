@@ -26,6 +26,9 @@ See section 4.3 & 4.4, good overview. Specifically explanation of Tanh vs Logist
 [cs231n lecture 5 nn part 2](https://www.youtube.com/watch?v=mzkOF4tULj8&t=2284s)
 Great overview and comparison of activation functions
 
+[Encyclopedia of Cognitive Science, Distributed Representations (2003) Tony Plate](http://ling.umd.edu/~ellenlau/courses/ling646/Plate_2003.pdf)
+Good overview of distributed representations, reasonable explanation of coarse coding
+even if a little light on detailed maths of this.
 
 Lazar, Ukani Zhou 2014
 https://neurokernel.github.io/rfc/nk-rfc2.pdf
