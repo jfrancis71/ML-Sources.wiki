@@ -8,6 +8,10 @@ Not strictly SDR's, but exceptionally well explained and interesting.
 2015, Subutai Ahmad, Jeff Hawkins
 Introduction to SDR's.
 
+[What Grid Cells Convey about Rat Location]
+(https://pdfs.semanticscholar.org/c3dd/a7f901a79d6aef11ec3fc2e93b8e9432b3ac.pdf)
+2008, Ila R. Fiete,1,3 Yoram Burak,1,4 and Ted Brookings
+
 [Binding and Normalization of Binary Sparse Distributed Representations by Context-Dependent Thinning](https://pdfs.semanticscholar.org/026a/1ec02e15aacd176148eedb487bbc08edf905.pdf)
 2001, Dmitri A. Rachkovsvkij Ernst M. Kussul
 
