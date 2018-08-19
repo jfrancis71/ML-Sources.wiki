@@ -8,6 +8,9 @@ Not strictly SDR's, but exceptionally well explained and interesting.
 2015, Subutai Ahmad, Jeff Hawkins
 Introduction to SDR's.
 
+[Resolution of Nested Neuronal Representations Can Be Exponential in the Number of Neurons]
+(https://epub.ub.uni-muenchen.de/14814/1/e018103.pdf)
+
 [What Grid Cells Convey about Rat Location]
 (https://pdfs.semanticscholar.org/c3dd/a7f901a79d6aef11ec3fc2e93b8e9432b3ac.pdf)
 2008, Ila R. Fiete,1,3 Yoram Burak,1,4 and Ted Brookings
