@@ -15,6 +15,9 @@ Introduction to SDR's.
 [Binding and Normalization of Binary Sparse Distributed Representations by Context-Dependent Thinning](https://pdfs.semanticscholar.org/026a/1ec02e15aacd176148eedb487bbc08edf905.pdf)
 2001, Dmitri A. Rachkovsvkij Ernst M. Kussul
 
+[Hinton lecture slides on distributed representations]
+(http://www.cs.toronto.edu/~bonner/courses/2014s/csc321/lectures/lec5.pdf)
+
 [ImageNet Classification with Deep Convolutional Neural Networks](http://www.cs.toronto.edu/~fritz/absps/imagenet.pdf)
 2012, Alex Krizhevsky Ilya Sutskever Geoffrey E. Hinton
 The paper that really kicked off the deep learning revolution
